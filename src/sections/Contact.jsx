@@ -16,23 +16,25 @@ const Contact = () => {
     setForm({ ...form, [name]: value });
   };
 
+  // service_4smv1fp
+  // template_o47syp2
+  // wXx0cZMr_LHaMlctE p-k
+
   const handleSubmit = (e) => {
     e.preventDefault();
     setLoading(true);
 
-    emailjs
-      .send(
-        import.meta.env.VITE_APP_EMAILJS_SERVICE_ID,
-        import.meta.env.VITE_APP_EMAILJS_TEMPLATE_ID,
-        {
-          from_name: form.name,
-          to_name: 'JavaScript Mastery',
-          from_email: form.email,
-          to_email: 'sujata@jsmastery.pro',
-          message: form.message,
-        },
-        import.meta.env.VITE_APP_EMAILJS_PUBLIC_KEY,
-      )
+    emailjs.send(
+      import.meta.env.VITE_APP_EMAILJS_SERVICE_ID,
+      import.meta.env.VITE_APP_EMAILJS_TEMPLATE_ID,
+      {
+        name: form.name,           // matches {{name}}
+        email: form.email,         // matches {{email}}
+        message: form.message,     // you can use {{message}} in your template body
+        title: "New Contact Request", // matches {{title}}
+      },
+      import.meta.env.VITE_APP_EMAILJS_PUBLIC_KEY
+    )
       .then(
         () => {
           setLoading(false);
@@ -68,7 +70,7 @@ const Contact = () => {
     <section className="c-space my-20" id="contact">
       {alert.show && <Alert {...alert} />}
 
-      <div className="relative min-h-screen flex items-center justify-center flex-col">
+      <div className="relative min-h-screen flex items-center justify-center flex-col p-10">
         <img src="/assets/terminal.png" alt="terminal-bg" className="absolute inset-0 min-h-screen" />
 
         <div className="contact-container">
@@ -88,7 +90,7 @@ const Contact = () => {
                 onChange={handleChange}
                 required
                 className="field-input"
-                placeholder="ex., John Doe"
+                placeholder="ex., Abdullah Rahmani"
               />
             </label>
 
@@ -101,7 +103,7 @@ const Contact = () => {
                 onChange={handleChange}
                 required
                 className="field-input"
-                placeholder="ex., johndoe@gmail.com"
+                placeholder="ex., abdullah@gmail.com"
               />
             </label>
 
