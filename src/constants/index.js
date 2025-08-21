@@ -178,7 +178,7 @@ export const workExperiences = [
     pos: 'Full Stack Engineer',
     duration: 'July 2023 | Present',
     title: "Every day at A2Z IT HUB, I get to do what drives me — build things that live on the web. As a Full Stack Engineer, I’m involved in every layer of the application.",
-    icon: '/assets/framer.svg',
+    icon: '/assets/a2z.jpg',
     animation: 'victory',
   },
   {
@@ -187,7 +187,7 @@ export const workExperiences = [
     pos: 'Full Stack Developer Intern',
     duration: 'Jan 2023 | July 2023',
     title: "A2Z IT Hub was my hands-on training ground in full stack development. I collaborated with team members to build responsive web apps using React.js and Node.js, while managing data flow with MongoDB and Express. It was a practical dive into real-world development.",
-    icon: '/assets/figma.svg',
+    icon: '/assets/a2z.jpg',
     animation: 'clapping',
   }
 ];
